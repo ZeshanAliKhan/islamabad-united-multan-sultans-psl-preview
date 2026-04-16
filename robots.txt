@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zeshanalikhan.github.io/islamabad-united-multan-sultans-psl-preview/sitemap.xml
+
